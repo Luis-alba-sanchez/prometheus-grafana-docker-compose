@@ -1,6 +1,6 @@
-# Become a Cloud and DevOps Engineer
+# Thanks to Rayan Slim for his tutorials
 
-Learn every tool that matters: [https://rslim087a.github.io/rayanslim](https://rslim087a.github.io/rayanslim)
+Installation of a prometheus data source and grafana dashboard tool using docker: https://www.youtube.com/watch?v=kAVBNgsrtik
 
 Run containers:
 docker compose up
@@ -9,11 +9,10 @@ Stop containers:
 docker compose stop
 
 Stop and remove all containers and network :
-docker compose down 
+docker compose down
 docker compose down -v to remove volumes as well
 
-
-from youtube video: https://www.youtube.com/watch?v=kAVBNgsrtik
+And The creation of the dashboard: https://youtu.be/Fpw4Rwpb160?si=UK0NR2bgF_i8tmVV
 
 To access prometheus web app:
 http://localhost:9090/ 
