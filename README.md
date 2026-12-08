@@ -2,6 +2,10 @@
 
 Installation of a prometheus data source and grafana dashboard tool using docker: https://www.youtube.com/watch?v=kAVBNgsrtik
 
+And The creation of the dashboard-indicators: https://youtu.be/Fpw4Rwpb160?si=UK0NR2bgF_i8tmVV
+
+-----
+
 Run containers:
 docker compose up
 
@@ -12,7 +16,7 @@ Stop and remove all containers and network :
 docker compose down
 docker compose down -v to remove volumes as well
 
-And The creation of the dashboard: https://youtu.be/Fpw4Rwpb160?si=UK0NR2bgF_i8tmVV
+-----
 
 To access prometheus web app:
 http://localhost:9090/ 
